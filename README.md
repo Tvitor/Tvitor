@@ -4,9 +4,9 @@
 </p>
 
 <h1 align="center">Vitor Sales</h1>
-<h3 align="center">Full-Stack  Developer | HealthTech & Radiology Systems Specialist</h3>
+<h3 align="center">Desenvolvedor Full-Stack | Agentes de IA</h3>
 <p align="center">
-  Rede D’Or São Luiz • +5 anos no core do RIS crítico (+70 hospitais)
+  Desenvolvedor full-stack há mais de 7 anos, com passagem pelos setores financeiro e de saúde. Há 6 anos trabalho com um grande volume de dados em um sistema crítico de radiologia que atende mais de 70 unidades em todo o Brasil. Hoje construo sistemas com agentes de IA com governança e segurança: segredos em cofre, agentes isolados, travas automáticas e controle de custo de tokens, com a IA usada só onde precisa de julgamento.
 </p>
 
 ### Core stack
@@ -35,10 +35,18 @@
 
 ### Atualmente – Rede D’Or São Luiz
 - Full-Stack Developer no core do RIS (Radiology Information System)  
-- Workflow radiológico para +70 unidades da maior rede privada da América Latina  
+- Workflow radiológico com grande volume de dados, para mais de 70 unidades em todo o Brasil  
 - Plantões críticos 24×7, salas de guerra e resolução de incidentes de alta severidade  
 - Destaque recorrente em ciclos PI (SAFe)  
 - Mentoria técnica + entrevistas de seleção
+
+### Agentes de IA com governança e segurança
+- Orquestração de vários agentes (Claude Code, Codex, OpenCode) trabalhando em fila  
+- Segredos em cofre, carregados só na hora da execução  
+- Agentes isolados em ambiente restrito, sem acesso a arquivos sensíveis  
+- Travas automáticas, como bloqueio de envio direto para a branch principal  
+- Controle de consumo e custo de tokens  
+- IA só onde precisa de julgamento; contas e checagens em scripts determinísticos
 
 ### Foco técnico
 - Arquitetura de alta concorrência com NestJS + TypeScript  
